@@ -1,0 +1,311 @@
+{
+  "instrument": "BINANCE:ETHUSDT.P",
+  "settlement_source": "https://fapi.binance.com/fapi/v1/fundingRate",
+  "timestamp_unit": "epoch milliseconds UTC",
+  "cashflow_long": "-position_ETH * mark_price_USDT * funding_rate",
+  "rows": 6576,
+  "first": 1577836800000,
+  "last": 1767196800001,
+  "maximum_gap_ms": 28800047,
+  "sources_by_count": {
+    "4h_mark_open_proxy": 4192,
+    "1m_mark_open_proxy": 6,
+    "funding_event": 2378
+  },
+  "csv_sha256": "ef023c7cfec941bbe429c1d18fda453ccc951a54559508d9a07f23ba69c9b4e2",
+  "api_pages": [
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1577836800000&endTime=1767225599999&limit=1000",
+      "sha256": "c51684438826dc9dd242b754b69dd8359880f89cc1443b8c39899a0f64cd536d",
+      "events": 1000
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1606608000008&endTime=1767225599999&limit=1000",
+      "sha256": "c8e1fc6346dfa71381cc4f06af1e3a76ea15cc4bc54c1648ff6a982992c8cd69",
+      "events": 1000
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1635408000001&endTime=1767225599999&limit=1000",
+      "sha256": "9c3afc57eedd719f2ebc13bbd3ca4cb541a8e6843905ccfc61fd68355be937f8",
+      "events": 1000
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1664208000001&endTime=1767225599999&limit=1000",
+      "sha256": "bc590f9396b928964e825ab926b4254b5b91e3acab2bfb8b18d10d3697d9d8d3",
+      "events": 1000
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1693008000001&endTime=1767225599999&limit=1000",
+      "sha256": "00b93f08e8fb90ee863fd98b7f3995204888e313977c9bc7f68ab6b10830a0cf",
+      "events": 1000
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1721808000001&endTime=1767225599999&limit=1000",
+      "sha256": "a9dc670b313fcecd0c49834568de307709b1944bab4d267ad9b30e974c2680f9",
+      "events": 1000
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/fundingRate?symbol=ETHUSDT&startTime=1750608000004&endTime=1767225599999&limit=1000",
+      "sha256": "cc628b1eafc29adf696ca82b534cd1a5acd48177a01c5304b5863e68a5658a70",
+      "events": 576
+    }
+  ],
+  "mark_archives": [
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-01.zip",
+      "archive_sha256": "119176fefabcd0064ebe5eee8f0d4742fed1eadbef8574324176094413156810",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-02.zip",
+      "archive_sha256": "b44528c314fe4ff70bf36419728734e76a48f1e8e9abb70b2434380cbc5aaba1",
+      "rows": 174
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-03.zip",
+      "archive_sha256": "fad4c26fc5ef991f823d048ed076154f07b4c64a2a3de8268aedae85a0787b8c",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-04.zip",
+      "archive_sha256": "8c015f170f067545eb818c8fb9289b7c858275b0f94db539519f67d7268922fa",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-05.zip",
+      "archive_sha256": "df8b8b2bce049caa056d11bd8aff2fa1a746f9bef27807a8fbeac42017aa0946",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-06.zip",
+      "archive_sha256": "53a6deff3dcd68d31d61eb7c4f1a2f930f5c84a7c78d2d16f9f8e70c21c3f77f",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-07.zip",
+      "archive_sha256": "35286a9c24cb36234706e4f7158da061d0a3ed372e1832bfc2b405f461948439",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-08.zip",
+      "archive_sha256": "9bc50f14a4c23ad3b4c24996d9d087af3db488d348badb604ffe1d9f8158759c",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-09.zip",
+      "archive_sha256": "1381c1c9003a9c1f5aec50664c38b4b7e164e1882ed469212124576683bdb48b",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-10.zip",
+      "archive_sha256": "9ce7d8efdbf3776c600d5103f0906c73d473ac9c3908d75372c37e8a2c90e9ad",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-11.zip",
+      "archive_sha256": "adcfc6e3705bbcf87dacd365663d04ae3006150ce2bf441734f5f1eaa50d54ad",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2020-12.zip",
+      "archive_sha256": "a580c4c9b077e57751f76fac4b95caa600802b080d237466e5a3610f607249e6",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-01.zip",
+      "archive_sha256": "35ac0ef13ab1aa71e2610b835441b057fd8ebda9015a1f1a51f8021bcd731e97",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-02.zip",
+      "archive_sha256": "3e52035d33922a4f76ebb694368b9d1147c2af39d4ff301691b3a81c3cffb757",
+      "rows": 168
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-03.zip",
+      "archive_sha256": "cba7fdced6c9c4a5da2481770aed4bcb055356cb2f150532f5f31b90c9b930de",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-04.zip",
+      "archive_sha256": "cda61ce03fca953f0cfed3c0f05e98a301e4cb9789a3082506618df4a9f56673",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-05.zip",
+      "archive_sha256": "e307a4d5270d000328470396ef2ed6518a443f17ccc31e5bf04a26da2ae57cbf",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-06.zip",
+      "archive_sha256": "a0705a299234c14d0663b9c26f0b64fac7da7590b603af982d4ed6e5ae8a4508",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-07.zip",
+      "archive_sha256": "19d10a3279ca07e96e158d3fa3a2af88b365cb67dd18c3bd5862f06d0764e12d",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-08.zip",
+      "archive_sha256": "54449add06f3803b5de494a6bb9803359a2c741fba03710a9b1823db59d5d586",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-09.zip",
+      "archive_sha256": "d7acf65aaa50590c20f73a426bfc043bebfe63cf80076659154f9ccdca7eb8a9",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-10.zip",
+      "archive_sha256": "3ae23e9458bc7bc6fe0857bdf9473dd9dd3b7f1e488e04293c06fbae8fda45f2",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-11.zip",
+      "archive_sha256": "1b3179fd707ea1b250e9dabee583270a57ad2efa01eedca16bae23d0345f5b5c",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2021-12.zip",
+      "archive_sha256": "66c299ba0326ed2e5e7576bed388b1884373b588c8a8544f643508f041455a03",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-01.zip",
+      "archive_sha256": "c06c1a504a167e9f08fcef45650eb2f4b00dca2eb8f5cc650e30acfc13845dc3",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-02.zip",
+      "archive_sha256": "7fd8f95a3bb466425cf2ec99dbfb28f98fcfc6e764bd6a2b024c6ef4d889feb3",
+      "rows": 168
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-03.zip",
+      "archive_sha256": "e5cc468e50a8eed19954717f12a6a1ec62e61ebfe44a6ac748337d2d7c5b49b6",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-04.zip",
+      "archive_sha256": "195a76acb82257bfdab6963b263b930b4d6742dc6291889070d428dd9484bbce",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-05.zip",
+      "archive_sha256": "8a333dc58313996071cd61e84f9626a99d4bd38d88f0b1d7b5e1d72c7401c5e5",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-06.zip",
+      "archive_sha256": "d10d824634181f689d9a88f06e17ef862d91166d1b6e8ec125d864864617849a",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-07.zip",
+      "archive_sha256": "82e07c606797e1a0628b4edd4b4f62f9234e23f4ae2286ebd164a26e94ae3de8",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-08.zip",
+      "archive_sha256": "9a836f6042b8423b87a8666c718ec918a55809d052221679300230f90234c3ae",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-09.zip",
+      "archive_sha256": "2956fa44503c0de78d72d24d04d8f4603e4c324f941838583466dfa84afef0da",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-10.zip",
+      "archive_sha256": "1b2f1c3dd96e982f8c8ead59af366bb000fc7e23d7fa7c4c4f6e79ea1d516261",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-11.zip",
+      "archive_sha256": "d0a8c13f04cc968db79c7e2a9058329434375b71cb014a16860c418632bf7000",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2022-12.zip",
+      "archive_sha256": "7c28abcfcc617be642fefe26bb586ca185b1555a9d1bb005b8dc4f43c49c0fa2",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-01.zip",
+      "archive_sha256": "477fbf018129df597efca36a8751c6cc01f12632f995d85467181bd66d3e9df3",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-02.zip",
+      "archive_sha256": "384cd643956a3499690e3a401a3ae0bec6cfaed1c6ccb735d7f6d42c8cbb7ea5",
+      "rows": 162
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-03.zip",
+      "archive_sha256": "3a15cfb456bc36fd2222550145dddeff09b618802d89773903fa0b9803af332d",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-04.zip",
+      "archive_sha256": "a1e4a45989d33941d3048f9f7cbd90d4e98c0008552eec6dff50b570893279bc",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-05.zip",
+      "archive_sha256": "af85a6a022bd821bf2f7ea52f5bae37dc7b34f856058f7a25e97b22d619bd20d",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-06.zip",
+      "archive_sha256": "f8fff927341bc16e5ee6a4ca23ab2da1b40bc2a4fe94e6265565ca32d311067e",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-07.zip",
+      "archive_sha256": "4e680370975219b3bbc2079a106e5468d14dbf1fda0ebb103a32419f3b1ce1b7",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-08.zip",
+      "archive_sha256": "be10a79a98f860415980c2dc03ee371c65d8119c311a880ffbf48a7acc72da6a",
+      "rows": 186
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-09.zip",
+      "archive_sha256": "37ac8883046bfe830b0786fea69091d1cfd182f06e57540ab3174903981f7cca",
+      "rows": 180
+    },
+    {
+      "url": "https://data.binance.vision/data/futures/um/monthly/markPriceKlines/ETHUSDT/4h/ETHUSDT-4h-2023-10.zip",
+      "archive_sha256": "12d9f66dc6c74d0e4e71f2b24b6beebf65bf37b8e790f57d2a9db8652d39437b",
+      "rows": 186
+    }
+  ],
+  "mark_rest_recovery": [
+    {
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1m&startTime=1664668800000&endTime=1664668859999&limit=1",
+      "sha256": "4a96bdfe1f50da3d18e056481217ef92f04a17fb5c48233652ed7f0d4e1c2053"
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1m&startTime=1664697600000&endTime=1664697659999&limit=1",
+      "sha256": "bdc23a8d74ddba99cd5ff08aaeb60c8d1204eaff4abd827cc6f903401a71cd8e"
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1m&startTime=1664726400000&endTime=1664726459999&limit=1",
+      "sha256": "d64492b482c8cfeeb372cc5f5b241446fede0fed5144b929669791b6b34082fb"
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1m&startTime=1677196800000&endTime=1677196859999&limit=1",
+      "sha256": "85d06f24e95c6c96e9ddb780005627529e5b2d94b99fc57e5a7556e9afbb9d9a"
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1m&startTime=1677225600000&endTime=1677225659999&limit=1",
+      "sha256": "647214a780f24f450b5362b8cdf933e44805691f97734107b59669350a84bf8e"
+    },
+    {
+      "url": "https://fapi.binance.com/fapi/v1/markPriceKlines?symbol=ETHUSDT&interval=1m&startTime=1677254400000&endTime=1677254459999&limit=1",
+      "sha256": "d62af85802a4b135fcbaba7cbf62c678873baaae8788ee1bde7dc70551772ecd"
+    }
+  ]
+}
